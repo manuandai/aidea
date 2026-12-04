@@ -53,7 +53,7 @@ telefono. Le funzioni gratuite restano gratuite anche nelle versioni successive.
 |---|---|---|---|
 | Timer a intervalli HIIT | Lavoro, recupero e serie per HIIT, Tabata e circuiti, con segnale e vibrazione a ogni cambio di fase | [Pagina](https://manuandai.github.io/aidea/app/timer.html) | [Informativa](https://manuandai.github.io/aidea/privacy/timer.html) |
 | Contagiorni per smettere | I giorni da quando hai lasciato un'abitudine, con traguardi, episodi e soldi non spesi | [Pagina](https://manuandai.github.io/aidea/app/contagiorni.html) | [Informativa](https://manuandai.github.io/aidea/privacy/contagiorni.html) |
-| Volume a orario | Suoneria e volumi che cambiano agli orari che scegli, più un silenzio rapido | [Pagina](https://manuandai.github.io/aidea/app/volume.html) | [Informativa](https://manuandai.github.io/aidea/privacy/volume.html) |
+| Volume a orario | Suoneria e volumi che cambiano agli orari che scegli, con in più il silenzio rapido | [Pagina](https://manuandai.github.io/aidea/app/volume.html) | [Informativa](https://manuandai.github.io/aidea/privacy/volume.html) |
 | In regola: scadenze e rinnovi | Bollo, assicurazione, documenti e bollette in un elenco, con gli avvisi in anticipo | [Pagina](https://manuandai.github.io/aidea/app/scadenze.html) | [Informativa](https://manuandai.github.io/aidea/privacy/scadenze.html) |
 | Omissis: filigrana documenti | Copri i dati di un documento o di una foto, scrivi a chi è destinata la copia e scegli il peso del file | [Pagina](https://manuandai.github.io/aidea/app/omissis.html) | [Informativa](https://manuandai.github.io/aidea/privacy/omissis.html) |
 
