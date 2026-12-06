@@ -41,6 +41,11 @@ The apps are free and complete. You can help with a donation of any amount on
 [PayPal](https://paypal.me/Manueai), an honest review on Google Play or a bug report. A donation unlocks nothing; see
 [Support](https://manuandai.github.io/aidea/en/support.html).
 
+### From the workshop
+
+[Bassotto for Claude](https://github.com/manuandai/claude-dachshund): a free, open-source mod for the Claude desktop app,
+with a pixel-art dachshund that walks on the prompt while Claude works and naps when the turn is over.
+
 ## Italiano
 
 Manu&Ai è uno studio indipendente che fa piccole app per Android, ognuna per un compito. Sono gratuite, funzionano
@@ -78,6 +83,11 @@ prima che escano e ha tutte le funzioni Premium gratis per sempre. Entrambe part
 Le app sono gratuite e complete. Puoi aiutarci con una donazione libera su [PayPal](https://paypal.me/Manueai), una
 recensione onesta su Google Play o una segnalazione. La donazione non sblocca niente; i dettagli sono nella pagina
 [Sostieni](https://manuandai.github.io/aidea/sostieni.html).
+
+### Dal laboratorio
+
+[Bassotto per Claude](https://github.com/manuandai/claude-dachshund): una mod gratuita e a codice aperto per l'app desktop
+di Claude, con un bassotto in pixel art che passeggia sul prompt mentre Claude lavora e dorme a turno finito.
 
 ---
 

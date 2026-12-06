@@ -193,6 +193,11 @@ a:hover { color: var(--color-accent-2); text-decoration-thickness: 2px; }
 @media (min-width: 56rem) { .sostegno { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
 .sostegno p { margin-top: var(--space-sm); max-width: 52ch; }
 .sostegno .azioni { margin-top: 0; }
+.progetto { display: grid; gap: var(--space-lg); margin-top: var(--space-xl); align-items: center; }
+@media (min-width: 48rem) { .progetto { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); } }
+.progetto-scatto { width: 100%; height: auto; border-radius: var(--radius-shot); box-shadow: 0 1px 2px var(--color-shadow), 0 8px 24px -12px var(--color-shadow); }
+.progetto h3 { font-size: var(--text-lg); line-height: 1.2; }
+.progetto p { margin-top: var(--space-sm); max-width: 52ch; }
 
 /* ---------- App page (Workbench) ---------- */
 .briciole { padding-top: var(--space-md); font-size: var(--text-sm); }
